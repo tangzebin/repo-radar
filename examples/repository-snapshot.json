@@ -1,0 +1,14 @@
+{
+  "fullName": "octo/repo-radar-demo",
+  "htmlUrl": "https://github.com/octo/repo-radar-demo",
+  "description": "Repository analytics demo",
+  "stars": 1800,
+  "pushedAt": "2026-06-08T12:00:00.000Z",
+  "license": {
+    "spdxId": "MIT",
+    "name": "MIT License"
+  },
+  "defaultBranch": "main",
+  "topics": ["github", "analytics", "open-source", "typescript"],
+  "archived": false
+}
